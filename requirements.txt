@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-core
+python-dotenv
+pydantic
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+Pillow
